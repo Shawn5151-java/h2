@@ -14,10 +14,11 @@
 			root
 		</property>
 		<property name="hibernate.show_sql">
-			false
+			ture
 		</property>
 		<property name="hibernate.format_sql">
 			ture
 		</property>
+
 	</session-factory>
 </hibernate-configuration>
